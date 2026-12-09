@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="theme-color" content="#173B59" />
+  <title>CampusCircle — One Campus. One Community. Everyone Contributes.</title>
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <!-- Desktop Demo Stage Controls (hidden on mobile screens) -->
+  <div class="desktop-stage-bar" id="desktopStageBar">
+    <div class="stage-brand">
+      <span class="stage-dot"></span>
+      <span><strong>CampusCircle</strong> Interactive Mobile Prototype</span>
+    </div>
+    <div class="stage-actions">
+      <button type="button" class="stage-btn" id="toggleFrameBtn" title="Toggle Phone Frame / Wide Mobile">
+        Phone Frame: On
+      </button>
+      <button type="button" class="stage-btn" id="quickAdminBtn" title="Jump to Staff Admin Dashboard">
+        Staff Admin View
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile App Shell -->
+  <div class="app-stage" id="appStage">
+    <div class="mobile-shell" id="mobileShell">
+      <!-- Dynamic Screen Container -->
+      <main class="screen-viewport" id="screenViewport" aria-live="polite"></main>
+
+      <!-- Bottom Navigation Bar (5 Tabs: Home, Problems, Skills, Games, Profile) -->
+      <nav class="bottom-nav hidden" id="bottomNav" aria-label="Primary Navigation">
+        <button type="button" class="nav-item active" data-tab="home">
+          <span class="nav-icon" data-icon="home"></span>
+          <span class="nav-label">Home</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="problems">
+          <span class="nav-icon" data-icon="shield"></span>
+          <span class="nav-label">Problems</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="skills">
+          <span class="nav-icon" data-icon="sparkles"></span>
+          <span class="nav-label">Skills</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="games">
+          <span class="nav-icon" data-icon="gamepad"></span>
+          <span class="nav-label">Games</span>
+        </button>
+        <button type="button" class="nav-item" data-tab="profile">
+          <span class="nav-icon" data-icon="user"></span>
+          <span class="nav-label">Profile</span>
+        </button>
+      </nav>
+
+      <!-- Global Modal Sheet -->
+      <div class="modal-backdrop hidden" id="modalBackdrop">
+        <div class="modal-sheet" id="modalSheet" role="dialog" aria-modal="true"></div>
+      </div>
+
+      <!-- Toast Notification -->
+      <div class="toast-container" id="toastContainer"></div>
+    </div>
+  </div>
+
+  <script defer src="./data.js"></script>
+  <script defer src="./games.js"></script>
+  <script defer src="./app.js"></script>
+</body>
+</html>
