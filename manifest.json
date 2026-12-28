@@ -1,7 +1,7 @@
 {
-  "name": "CampusCircle",
-  "short_name": "CampusCircle",
-  "description": "One Campus. One Community. Everyone Contributes. Solve Problems, Exchange Skills, and Play Together.",
+  "name": "CampusSphere",
+  "short_name": "CampusSphere",
+  "description": "Unified student community and campus collaboration platform: Societies, Skill-Barter, Study Squads, and Campus Pulse.",
   "start_url": "./index.html",
   "display": "standalone",
   "background_color": "#FFFFFF",

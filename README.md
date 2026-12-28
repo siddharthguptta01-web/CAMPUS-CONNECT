@@ -1,37 +1,36 @@
-# CampusCircle
+# CampusSphere — Unified Student Community & Campus Collaboration Platform
 
-**Tagline:** One Campus. One Community. Everyone Contributes.  
-**Motto:** Solve Problems. Exchange Skills. Play Together.
+**CampusSphere** is a mobile-first web application prototype designed to connect college students through four primary collaboration pillars:
 
-CampusCircle is a mobile-first, zero-dependency interactive application prototype built for student communities and campus innovation labs.
+1. **Society & Clubs Discovery Hub** — Explore campus organizations across 7 categories, inspect coordinator details and upcoming events, bookmark clubs, and submit membership requests.
+2. **Peer Skill-Barter** — Connect via a **Skills I Can Teach ↔ Skills I Want to Learn** model powered by a transparent, rule-based mutual matching engine with match explanations and Online/In-Person session requests.
+3. **Micro-Communities / Study Squads** — Discover, create, join, or request access to public and private study squads with group capacity limits, announcements, member rosters, and a local discussion feed.
+4. **Campus Pulse** — Community-driven campus issue reporting with unique `CP-2026-XXXX` IDs, image validation (JPG/PNG/WEBP/GIF up to 2 MB), duplicate-safe upvoting, 4-stage status tracking (`Submitted` → `Under Review` → `In Progress` → `Resolved`), and a supporting Staff Admin review interface.
 
-## Quick Start
+---
 
-1. Double-click `index.html` in `c:\Users\acer\OneDrive\Documents\CAMPUS CONNECT` to open CampusCircle directly in any modern mobile or desktop browser (Chrome, Edge, Safari, Firefox) — no build tools or internet required.
-2. On desktop screens, use the top bar toggle (**Phone Frame: On/Off**) to preview the 412px mobile viewport or expand to wide mobile mode.
-3. Use **Demo as Student** or **Staff Admin Portal** on the Login screen for instant 1-tap evaluation.
+## Architecture & File Structure
 
-## Implemented Modules & 14 Screens
+| File | Responsibility |
+|---|---|
+| [index.html](file:///c:/Users/acer/OneDrive/Documents/CAMPUS%20CONNECT/index.html) | Mobile-first application shell, 6-tab primary navigation (`Home`, `Societies`, `Skills`, `Squads`, `Pulse`, `Profile`), modal sheet, toast container, and desktop frame switcher |
+| [styles.css](file:///c:/Users/acer/OneDrive/Documents/CAMPUS%20CONNECT/styles.css) | Minimal design system (Deep Navy `#173B59`, Teal `#1F9D78`, neutral surfaces) and responsive layouts |
+| [data.js](file:///c:/Users/acer/OneDrive/Documents/CAMPUS%20CONNECT/data.js) | Normalized entity models, input/file validation, transparent rule-based skill matching, domain operations, and `localStorage` persistence (`campussphere_state_v2`) |
+| [app.js](file:///c:/Users/acer/OneDrive/Documents/CAMPUS%20CONNECT/app.js) | Screen router, UI state separation, event binding, HTML escaping, and interactive workflows |
+| [manifest.json](file:///c:/Users/acer/OneDrive/Documents/CAMPUS%20CONNECT/manifest.json) | Web app manifest metadata |
 
-1. **Welcome & Login Screen** — Branded splash, student credentials login, and instant Student / Staff Admin demo buttons.
-2. **Student Registration Screen** — Full onboarding with Department, Year, Roll Number, Skills to Teach, and Skills to Learn.
-3. **Home Dashboard** — Personalized greeting, notifications badge, 3 interactive pillar hero cards, recent reports, trending skills, active peer teachers, top gamers, and live activity feed.
-4. **Problem Reporting Screen** — Title with smart category suggestion, category & campus location selectors, description, photo upload + sample campus photo, anonymous toggle, and unique `CC-2026-XXXX` ID generation.
-5. **Complaint Tracking Screen** — Filter by `Pending`, `In Progress`, `Resolved`, or `My Reports`; search by ID/keyword; community "Support" upvotes; and live timeline modal.
-6. **Skill Exchange Screen** — Search and filter across 9 skill categories, Smart Match suggestions, and Manage Requests tab.
-7. **Student Discovery & Profiles** — Detailed peer profile cards with verified badges, ratings, sessions completed, skills offered, and skills wanted.
-8. **Learning Request Screen** — Schedule a skill-swap session (in-person campus spot or online) and demonstrate two-way Accept/Decline/Simulate Peer Reply.
-9. **Game Zone Screen** — Optional lightweight study-break hub with Daily Challenge, Achievement Badges, and 6 games.
-10. **Individual Game Screens** — Playable **Flappy Campus**, **Campus Chess** (vs Bot or 2P), **Tic-Tac-Toe** (vs Bot or 2P), **Sudoku 9×9** (validator + hints + timer), **2048 Merge** (swipe + keyboard + D-pad), and **Arcade Snake**.
-11. **Gaming Leaderboard** — Fair skill-weighted scoring (personal bests + win-rate efficiency + daily challenge bonus), Weekly & All-Time tabs, per-game filters, and clear distinction between **Sample Campus League** and **Live You** scores.
-12. **Notifications Screen** — Real-time updates across complaints, skill requests, and game achievements.
-13. **Student Profile Screen** — Editable skill chips, contribution metrics, game badges, demo data reset, and logout.
-14. **Administration Dashboard** — Staff analytics, category breakdown chart, team responsibility assignment, and live status updates (`Pending` → `In Progress` → `Resolved`) synced back to students.
+---
 
-## Architecture (Future-Ready)
+## Prototype Scope & Known Limitations
 
-- [index.html](file:///c:/Users/acer/OneDrive/Documents/CAMPUS%20CONNECT/index.html) — Mobile app shell & navigation chrome
-- [styles.css](file:///c:/Users/acer/OneDrive/Documents/CAMPUS%20CONNECT/styles.css) — Brand palette (`#173B59` Navy, `#20A477` Green, `#FFFFFF` / `#F5F7FA`) and responsive mobile system
-- [data.js](file:///c:/Users/acer/OneDrive/Documents/CAMPUS%20CONNECT/data.js) — Persistent `localStorage` state, sample datasets, AI keyword categorization helper, and fair scoring engine
-- [games.js](file:///c:/Users/acer/OneDrive/Documents/CAMPUS%20CONNECT/games.js) — All 6 self-contained playable games with clean lifecycle mounting/unmounting
-- [app.js](file:///c:/Users/acer/OneDrive/Documents/CAMPUS%20CONNECT/app.js) — Screen router, interactive journeys A/B/C, modals, and admin synchronization
+- **Local Persistence Only:** All data (profiles, societies, skill requests, study squads, Campus Pulse reports, votes, and notifications) is persisted locally in the browser via `localStorage`. There is no backend server or multi-user real-time sync.
+- **Demo Authentication & Role Switching:** Sign-in, registration, and the **Staff Admin View** toggle operate purely on the client side for demonstration purposes and do **not** provide production authentication or server-side authorization.
+- **Demonstration Data:** All sample societies, student profiles, study squads, and Campus Pulse updates are demonstration records clearly labeled as demo data. No external college authorities or AI services are integrated.
+
+---
+
+## Instructions to Run
+
+1. Open [index.html](file:///c:/Users/acer/OneDrive/Documents/CAMPUS%20CONNECT/index.html) directly in any modern mobile or desktop browser (Chrome, Edge, Safari, Firefox) — no build tools or package manager required.
+2. On desktop screens, use the top bar **Phone Frame: On/Off** button to toggle between a 420px mobile frame and a wider responsive view.
+3. Click **Demo as Student** (or **Create Profile**) to explore all four modules, or **Demo as Staff Admin** to review and update Campus Pulse report statuses.
