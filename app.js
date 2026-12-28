@@ -283,8 +283,9 @@
     return `
       <div class="auth-screen">
         <div class="auth-hero">
-          <div class="auth-logo-circle">${icon('logo')}</div>
-          <h1>CampusSphere</h1>
+          <div class="auth-logo-wrap">
+            <img src="./assets/logo.png" alt="CampusSphere Logo" class="auth-logo-img" />
+          </div>
           <p>Unified Student Community &amp; Campus Collaboration</p>
         </div>
 
@@ -425,7 +426,7 @@
       <header class="app-topbar">
         <div class="topbar-left">
           <div class="brand-mark">
-            <span class="brand-icon">${icon('logo')}</span>
+            <img src="./assets/logo.png" alt="CampusSphere" class="brand-logo-img" />
             <div>
               <div class="brand-name">Campus<span>Sphere</span></div>
               <div style="font-size:11px;color:var(--text-muted);font-weight:600;">Campus Collaboration Hub</div>
