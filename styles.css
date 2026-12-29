@@ -114,6 +114,14 @@ button {
     gap: 8px;
   }
 
+  .stage-logo {
+    height: 24px;
+    width: auto;
+    max-width: 90px;
+    object-fit: contain;
+    display: block;
+  }
+
   .stage-dot {
     width: 9px;
     height: 9px;
@@ -278,11 +286,10 @@ button {
 
 .brand-logo-img {
   width: auto;
-  height: 36px;
-  max-width: 140px;
+  height: 40px;
+  max-width: 160px;
   border-radius: 6px;
   object-fit: contain;
-  background: #fff;
   flex-shrink: 0;
   display: block;
 }
