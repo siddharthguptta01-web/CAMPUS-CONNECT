@@ -427,10 +427,6 @@
         <div class="topbar-left">
           <div class="brand-mark">
             <img src="./assets/logo.png" alt="CampusSphere" class="brand-logo-img" />
-            <div>
-              <div class="brand-name">Campus<span>Sphere</span></div>
-              <div style="font-size:11px;color:var(--text-muted);font-weight:600;">Campus Collaboration Hub</div>
-            </div>
           </div>
         </div>
         <div style="display:flex;align-items:center;gap:8px;">
